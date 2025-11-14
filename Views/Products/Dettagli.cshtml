@@ -1,0 +1,23 @@
+﻿@model U1_W2_D5_Epick_Weekly_Project_Back.Models.ProductViewModel
+
+@{
+    ViewData["Title"] = "Dettagli prodotto";
+}
+
+<h2 style="text-align:center; margin:20px 0;">@Model.Name</h2>
+
+<div style="display:flex; justify-content:center; gap:30px; flex-wrap:wrap; margin-top:20px;">
+
+    <div style="width:300px; text-align:center;">
+        <img src="@Model.CoverImageUrl" alt="@Model.Name" style="width:100%; height:220px; object-fit:cover; border-radius:8px;" />
+        <p style="margin:10px 0; font-weight:bold;">Prezzo: $@Model.Price</p>
+        <p>@Model.Description</p>
+    </div>
+
+    <div style="width:300px; text-align:center;">
+        <h4>Altre immagini</h4>
+        <img src="@Model.ExtraImageUrl1" alt="Extra 1" style="width:100%; height:140px; object-fit:cover; border-radius:6px; margin-bottom:10px;" />
+        <img src="@Model.ExtraImageUrl2" alt="Extra 2" style="width:100%; height:140px; object-fit:cover; border-radius:6px;" />
+    </div>
+
+</div>
